@@ -1,0 +1,8 @@
+#Ignorar archivos específicos
+secretos.txt
+
+#Ignorar carpetas completas y su contenido
+logs/
+
+#También puedes ignorar tipos de archivos (ej. todos los .log)
+*.log
